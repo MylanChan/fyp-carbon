@@ -206,9 +206,9 @@ export class LabMazeScene extends Phaser.Scene {
 
     // Coordinate rulers along top (X) and left (Y)
     const labelStyle: Phaser.Types.GameObjects.Text.TextStyle = {
-      fontFamily: '"JetBrains Mono", monospace',
+      fontFamily: '"IBM Plex Mono", monospace',
       fontSize: '13px',
-      color: '#7C93AB',
+      color: '#95AEC7',
     };
 
     for (let x = 0; x < snapshot.width; x++) {

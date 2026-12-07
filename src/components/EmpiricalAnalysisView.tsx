@@ -154,9 +154,9 @@ function GrowthChartSvg({
                 x={PAD_L - 8}
                 y={py + 4}
                 textAnchor="end"
-                fill="#7D93A8"
-                fontSize="11"
-                fontFamily="JetBrains Mono, monospace"
+                fill="#9BB0C4"
+                fontSize="12"
+                fontFamily="IBM Plex Mono, monospace"
               >
                 {tv}
               </text>
@@ -270,19 +270,19 @@ function GrowthChartSvg({
                 x={px}
                 y={H - 22}
                 textAnchor="middle"
-                fill="#C4D4E4"
-                fontSize="11"
-                fontFamily="JetBrains Mono, monospace"
+                fill="#DCE7F2"
+                fontSize="12"
+                fontFamily="IBM Plex Mono, monospace"
               >
                 {sc.label}
               </text>
               <text
                 x={px}
-                y={H - 8}
+                y={H - 7}
                 textAnchor="middle"
-                fill="#6F869D"
-                fontSize="10"
-                fontFamily="JetBrains Mono, monospace"
+                fill="#9BB0C4"
+                fontSize="12"
+                fontFamily="IBM Plex Mono, monospace"
               >
                 N≈{Math.round(sc.meanWalkableCells)}
               </text>
